@@ -1,0 +1,5 @@
+Table: 5 rows x 4 columns, 0 duplicate row(s).
+- city (text): 5 unique, 0 missing (0.0%); top: Lisbon x1, Porto x1, Braga x1
+- population (integer): 5 unique, 0 missing (0.0%); min 65000, max 545000, mean 236000, median 193000
+- founded (integer): 4 unique, 1 missing (20.0%); min 1123, max 1540, mean 1237.25, median 1143
+- coastal (boolean): 2 unique, 0 missing (0.0%); top: yes x3, no x2
